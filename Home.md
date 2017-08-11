@@ -1,12 +1,12 @@
 Welcome to the mega-scraper wiki!
 
-##Todo
+## Todo
 - Redit Bot
 - Process Scheduling
 - Email
 
 
-##First Milestone
+## First Milestone
 - Get flask app running (localhost)
 - Be able to scrape reddit for Game of Thrones or a hardcoded movie string
 - Be able to keep making the request in intervals
