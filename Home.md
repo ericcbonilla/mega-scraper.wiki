@@ -1,5 +1,12 @@
 Welcome to the mega-scraper wiki!
 
+
+## Packages used
+- flask
+- apscheduler
+- praw
+
+
 ## Todo
 - Redit Bot
 - Process Scheduling
